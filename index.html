@@ -104,7 +104,7 @@
   function resize(){ canvas.width = window.innerWidth; canvas.height = window.innerHeight; }
   window.addEventListener('resize', resize); resize();
   function startConfetti(){
-    confettiPieces.push(...Array.from({length: 2}, ()=>({x: Math.random()*canvas.width,y: -20,r: 3 + Math.random()*5,c: `hsl(${Math.floor(Math.random()*360)}, 85%, 65%)`,v: 0.5 + Math.random()*1,w: (Math.random()-.5)*1})));
+    confettiPieces.push(...Array.from({length: 1}, ()=>({x: Math.random()*canvas.width,y: -20,r: 3 + Math.random()*5,c: `hsl(${Math.floor(Math.random()*360)}, 85%, 65%)`,v: 0.5 + Math.random()*1,w: (Math.random()-.5)*1})));
     ctx.clearRect(0,0,canvas.width,canvas.height);
     confettiPieces.forEach(p=>{
       p.y += p.v; p.x += Math.sin(p.y/15)*p.w;
@@ -118,3 +118,6 @@
 </script>
 </body>
 </html>
+
+</html>
+
